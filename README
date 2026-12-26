@@ -1,0 +1,90 @@
+🛡️ Ryzoria – Phishing URL Detection System
+
+AI/ML-Based Phishing URL Detection
+
+Ryzoria is a phishing URL detection system designed to identify potentially malicious and fraudulent URLs using Machine Learning. The project aims to help users distinguish between legitimate and suspicious websites and improve awareness of online phishing threats.
+
+🚀 Project Overview
+
+Phishing attacks are a common cybersecurity threat in which attackers use deceptive websites and URLs to trick users into sharing sensitive information.
+
+Ryzoria uses a Machine Learning-based approach to analyse URLs and classify them as Legitimate (Good) or Phishing (Bad).
+
+The system combines a Flutter-based Android application with a Python Flask REST API to provide URL classification.
+
+✨ Key Features
+
+- URL-based phishing detection.
+- Machine Learning-powered classification.
+- Random Forest Classifier.
+- Text feature extraction using CountVectorizer.
+- Flutter-based Android application.
+- Python Flask REST API integration.
+- Real-time URL prediction through the application.
+- Simple and user-friendly interface.
+
+🧰 Technologies Used
+
+Technology| Purpose
+Python| Backend development
+Flask| REST API
+Flutter| Android application
+Machine Learning| URL classification
+Random Forest| Classification algorithm
+CountVectorizer| Feature extraction
+Pandas| Data processing
+Scikit-learn| Model training and evaluation
+
+⚙️ System Architecture
+
+1. User enters a website URL in the Flutter application.
+2. The application sends the URL to the Flask API.
+3. The backend processes the URL.
+4. CountVectorizer extracts the required features.
+5. The trained Random Forest model predicts the URL category.
+6. The result is returned to the application.
+
+📊 Model Performance
+
+The Random Forest model was evaluated using an 80:20 training and testing split.
+
+Evaluation Metric| Result
+Training Accuracy| 95.25%
+Testing Accuracy| 93.50%
+Precision| 88.52%
+Recall| 90.00%
+F1-Score| 89.26%
+
+These are the reported evaluation results from the project's test dataset.
+
+🎯 Project Objectives
+
+- Detect potentially malicious URLs using Machine Learning.
+- Understand phishing techniques and URL-based threats.
+- Apply feature extraction and classification techniques.
+- Integrate an ML model with a mobile application.
+- Promote safer browsing practices.
+
+🔮 Future Improvements
+
+- Integrate more advanced URL analysis techniques.
+- Improve detection of previously unseen phishing URLs.
+- Expand and regularly update the training dataset.
+- Add additional security checks.
+- Improve model accuracy and reduce false predictions.
+
+⚠️ Disclaimer
+
+Ryzoria is an educational cybersecurity project. Its predictions are not a guarantee that a website is safe or malicious. Users should independently verify suspicious websites and avoid sharing sensitive information on untrusted pages.
+
+👨‍💻 Developer
+
+Sarthak Tripathi
+
+B.Tech – Information Technology
+
+Interested in Cybersecurity, Machine Learning and AI Security.
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
